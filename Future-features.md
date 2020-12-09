@@ -6,3 +6,5 @@
 * Stop update when web is stable
 
 * Add `ArcLike` trait to allow arcs to be user-defined objects
+
+* Add dark-mode
