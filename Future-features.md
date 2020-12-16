@@ -1,4 +1,4 @@
-* Add ability to zoom and pan
+* ~~Add ability to zoom and pan~~
 
 * Add mass field to `NodeLike` specify how much a Node position is affected by others
 * Add CSV or xml import graph data set
